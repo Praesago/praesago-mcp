@@ -1,8 +1,12 @@
 # praesago-mcp
 
+[![Praesago/praesago-mcp MCP server](https://glama.ai/mcp/servers/Praesago/praesago-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Praesago/praesago-mcp) [![Praesago MCP connector](https://glama.ai/mcp/connectors/com.praesago/praesago/badges/score.svg)](https://glama.ai/mcp/connectors/com.praesago/praesago)
+
 A local MCP server for [Praesago](https://praesago.com): property and area data for every postcode district in **England and Wales**
 (sold prices, rents, live listings statistics, planning, crime, schools, flood risk, broadband, council tax and more), for Claude,
 Cursor and any other MCP client.
+
+Documentation: [quickstart](https://praesago.com/docs/quickstart) · [MCP setup](https://praesago.com/docs/mcp) · [API reference](https://praesago.com/docs/api) · [all docs](https://praesago.com/docs)
 
 It is a small bridge with no dependencies. It runs on your machine over stdio and forwards each message to the hosted Praesago MCP
 server at `https://praesago.com/api/mcp`. If your client can connect to a remote MCP server by URL, you can use that URL directly
